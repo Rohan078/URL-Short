@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+urls.db
+instance/
+*.log
+*.pyc
+.DS_Store
+.idea/*
+envi
